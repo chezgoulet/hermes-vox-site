@@ -1,12 +1,12 @@
 {
-  "VERSION": "0.10.0",
-  "VERSION_CODE": "152",
-  "TAG": "v0.10.0",
+  "VERSION": "0.10.1",
+  "VERSION_CODE": "153",
+  "TAG": "v0.10.1",
   "RELEASE_DATE": "30 December 2026",
-  "APK_NAME": "hermes-vox-0.10.0.apk",
-  "APK_SIZE_MB": "85.3",
-  "APK_SHA256": "a8a15d63056ee51aa6737abddb94ef910adddd17fed96ee0a9022211a44ad7bb",
-  "APK_SHA256_SHORT": "a8a15d63056e",
-  "DOWNLOAD_URL": "https://github.com/chezgoulet/hermes-vox/releases/download/v0.10.0/hermes-vox-0.10.0.apk",
-  "RELEASE_TITLE": "Hermes Vox 0.10.0"
+  "APK_NAME": "hermes-vox-0.10.1.apk",
+  "APK_SIZE_MB": "93.2",
+  "APK_SHA256": "bb5699e4577a890efea6297fdfdf04c1f14d9ffcf2871dc569bc761160cbcdae",
+  "APK_SHA256_SHORT": "bb5699e4577a",
+  "DOWNLOAD_URL": "https://github.com/chezgoulet/hermes-vox/releases/download/v0.10.1/hermes-vox-0.10.1.apk",
+  "RELEASE_TITLE": "Hermes Vox 0.10.1 \u2014 Piper voices restored"
 }
