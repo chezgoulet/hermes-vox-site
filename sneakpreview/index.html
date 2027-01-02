@@ -78,6 +78,8 @@ h2 { font-size:clamp(2.1rem,4.6vw,3.3rem);font-weight:600;letter-spacing:-.005em
 .sheet summary { cursor:pointer;color:var(--cyan);font:600 .8rem/1.4 var(--display);letter-spacing:.12em;text-transform:uppercase; }
 .sheet img { margin-top:14px;border:1px solid var(--line);border-radius:14px;background:#000; }
 @media (max-width:840px) { .loops.two { grid-template-columns:1fr; } .under { grid-template-columns:1fr; } section { padding:48px 0; } .section-head { flex-wrap:wrap;gap:10px; } .rule { display:none; } .note .wrap { flex-direction:column;gap:4px; } }
+.why { border-bottom:1px solid var(--line); }
+.why-lead { margin:12px 0 0; max-width:760px; color:var(--dim); font-size:1.04rem; line-height:1.65; }
 .close { border-top:1px solid var(--line);background:radial-gradient(60% 80% at 50% 0%,rgba(0,229,255,.06),transparent 70%);padding:66px 0 76px; }
 .close h2 { max-width:800px; }
 .close p { max-width:670px;color:var(--dim);margin:16px 0 0; }
@@ -121,6 +123,19 @@ h2 { font-size:clamp(2.1rem,4.6vw,3.3rem);font-weight:600;letter-spacing:-.005em
       <span>Everything here is early concept work. Nothing here is shipped or promised. The animations are live particle studies drawn in your browser; small labels in the study sheets show timing in seconds, not dates.</span>
     </div>
   </div>
+
+  <section id="why" class="why">
+    <div class="wrap">
+      <p class="kicker">Why this study</p>
+      <h2>A form for your own agent, and a name of our own</h2>
+      <p class="why-lead">A unique name and character help show what this app is. It gives a voice to an agent you run yourself, with the speech work on your phone. Voxolotl is one study toward that goal.</p>
+      <div class="under">
+<div class="card"><h3>A visible form for our goals</h3><p>Voxolotl gives our design goals a visible form. It is a calm animal made of small particles. Its look and actions show how we want the app to behave.</p><p>The avatar works as a framework with a plug-in system. We want to add more avatars over time. We would welcome help from people in our community to build them.</p><p>The same design leaves room for another agent later. It could also leave room for another AI backend. We have made no plan for that step yet.</p></div>
+<div class="card"><h3>An open question about our name</h3><p>The name Hermes belongs to a project from Nous Research. We do not know if Nous Research is okay with other projects using it in their names. Many people in our community are moving away from it.</p><p>Voxolotl is one possible answer to that question. This study shows how a new name and character might feel in use.</p><p>No decision has been made here. Hermes Vox has no affiliation with Nous Research.</p></div>
+      </div>
+      <p class="small-print">This concept study explores one possible answer, and nothing is decided yet.</p>
+    </div>
+  </section>
 
   <section id="creature">
     <div class="wrap">
