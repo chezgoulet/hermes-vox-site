@@ -24,13 +24,11 @@ img { display: block; max-width: 100%; height: auto; }
 :focus-visible { outline: 2px solid var(--cyan); outline-offset: 4px; border-radius: 8px; }
 .wrap { width: min(100% - 40px, var(--max)); margin-inline: auto; }
 @media (max-width: 640px) { .wrap { width: min(100% - 28px, var(--max)); } }
-
 .top { padding: 22px 0 0; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .mark { font: 700 1.05rem/1 var(--display); letter-spacing: .18em; text-transform: uppercase; color: var(--ink); }
 .mark span { color: var(--coral); }
 .tag { font: 600 .72rem/1 var(--display); letter-spacing: .16em; text-transform: uppercase; color: var(--cyan); border: 1px solid #17414c; background: rgba(0, 229, 255, .05); border-radius: 999px; padding: 7px 12px; white-space: nowrap; }
 @media (max-width: 640px) { .tag { font-size: .64rem; padding: 6px 9px; letter-spacing: .10em; } .mark { font-size: .95rem; } }
-
 .hero { position: relative; isolation: isolate; padding: 60px 0 64px; overflow: hidden; }
 .hero::before {
   content: ""; position: absolute; inset: -30% -20% auto -30%; height: 900px; z-index: -2; pointer-events: none;
@@ -58,28 +56,29 @@ h1 { font-size: clamp(4rem, 10vw, 7.6rem); font-weight: 700; letter-spacing: -.0
 .cue { display: inline-flex; align-items: center; gap: 10px; margin-top: 28px; color: var(--cyan); font: 600 .84rem/1 var(--display); letter-spacing: .15em; text-transform: uppercase; text-decoration: none; }
 .cue::after { content: "↓"; color: var(--coral); font-size: 1rem; }
 @media (max-width: 860px) { .hero { padding-top: 34px; } .hero-grid { grid-template-columns: 1fr; } h1 { font-size: clamp(3.7rem, 18vw, 6rem); } }
-
 .note { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); background: linear-gradient(90deg, rgba(0,229,255,.035), transparent 55%, rgba(255,138,107,.035)); }
 .note .wrap { display: flex; gap: 14px; align-items: baseline; padding: 15px 0; color: var(--dim); font-size: .92rem; }
 .note strong { color: var(--coral); font: 600 .78rem/1.4 var(--display); letter-spacing: .15em; text-transform: uppercase; white-space: nowrap; }
-
 section { padding: 68px 0; }
 .section-head { display: flex; align-items: baseline; justify-content: space-between; gap: 20px; margin-bottom: 24px; }
 .kicker { margin: 0 0 10px; color: var(--cyan); font: 600 .78rem/1.4 var(--display); letter-spacing: .18em; text-transform: uppercase; }
 h2 { font-size: clamp(2.1rem, 4.6vw, 3.3rem); font-weight: 600; letter-spacing: -.005em; }
 .rule { flex: 1; height: 1px; min-width: 30px; background: linear-gradient(90deg, var(--line), transparent); }
-.panel { margin: 0; border: 1px solid var(--line); border-radius: 20px; overflow: hidden; background: var(--card); box-shadow: 0 18px 70px rgba(0, 0, 0, .55); }
-.panel img { width: 100%; background: #000; }
-.panel figcaption { padding: 13px 16px 15px; color: var(--dim); font-size: .86rem; line-height: 1.5; border-top: 1px solid var(--line); }
-.panel figcaption em { color: var(--coral); font-style: normal; }
-.two { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(240px, .55fr); gap: 26px; align-items: start; }
-.two.reverse { grid-template-columns: minmax(240px, .55fr) minmax(0, 1.45fr); }
-.side { display: grid; gap: 18px; }
+.loops { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px; }
+.loops.two { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 760px; }
+.loop { margin: 0; border: 1px solid var(--line); border-radius: 16px; overflow: hidden; background: var(--card); box-shadow: 0 14px 50px rgba(0,0,0,.5); }
+.loop img { width: 100%; background: #000; }
+.loop figcaption { padding: 10px 14px 12px; color: var(--ink); font: 600 1rem/1.2 var(--display); letter-spacing: .08em; text-transform: lowercase; border-top: 1px solid var(--line); }
+.under { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 22px; align-items: start; }
 .card { border: 1px solid var(--line); border-radius: 16px; padding: 20px; background: rgba(7, 13, 19, .72); }
 .card h3 { font-size: 1.3rem; font-weight: 600; letter-spacing: .01em; color: var(--ink); }
 .card p { margin: 8px 0 0; color: var(--dim); font-size: .94rem; line-height: 1.6; }
-.small-print { margin: 18px 0 0; color: var(--faint); font-size: .82rem; line-height: 1.6; }
-@media (max-width: 840px) { .two, .two.reverse { grid-template-columns: 1fr; } section { padding: 48px 0; } .section-head { flex-wrap: wrap; gap: 10px; } .rule { display: none; } .note .wrap { flex-direction: column; gap: 4px; } }
+.caption { margin: 16px 0 0; color: var(--dim); font-size: .9rem; line-height: 1.55; }
+.small-print { margin: 16px 0 0; color: var(--faint); font-size: .82rem; line-height: 1.6; }
+.sheet { margin: 20px 0 0; border-top: 1px solid var(--line); padding-top: 14px; }
+.sheet summary { cursor: pointer; color: var(--cyan); font: 600 .8rem/1.4 var(--display); letter-spacing: .12em; text-transform: uppercase; }
+.sheet img { margin-top: 14px; border: 1px solid var(--line); border-radius: 14px; background: #000; }
+@media (max-width: 840px) { .loops.two { grid-template-columns: 1fr; } .under { grid-template-columns: 1fr; } section { padding: 48px 0; } .section-head { flex-wrap: wrap; gap: 10px; } .rule { display: none; } .note .wrap { flex-direction: column; gap: 4px; } }
 .close { border-top: 1px solid var(--line); background: radial-gradient(60% 80% at 50% 0%, rgba(0, 229, 255, .06), transparent 70%); padding: 66px 0 76px; }
 .close h2 { max-width: 800px; }
 .close p { max-width: 670px; color: var(--dim); margin: 16px 0 0; }
@@ -99,17 +98,17 @@ h2 { font-size: clamp(2.1rem, 4.6vw, 3.3rem); font-weight: 600; letter-spacing: 
     <div class="wrap hero-grid">
       <div>
         <div class="eyebrow">
-          <span class="pill">A direction, not a release</span>
+          <span class="pill">An idea under study</span>
           <span class="pill warm">Latest studies</span>
         </div>
         <h1>Voxolotl</h1>
-        <p class="lead">A voice with a body. An axolotl made of particles, explored as a possible presence for the agent on screen.</p>
-        <p class="intro">The direction is a form living in a field of particles, not a mascot beside a text box. It is built from real depth — points with core and edge, light and occlusion — and modelled on the animal rather than a cartoon of it.</p>
+        <p class="lead">A voice gains a visible axolotl form in this study. Small glowing points form a possible presence for the agent on screen.</p>
+        <p class="intro">The form lives inside a deep field of points, with parts nearer and farther away. Its wide, flat head has small eyes set far apart and a straight mouth. It can face you while listening, then drift while resting or working.</p>
         <a class="cue" href="#creature">See the studies</a>
       </div>
       <figure class="hero-art">
         <img src="img/hero-app.webp" width="580" height="440" alt="The latest app-rendered Voxolotl: a long particle axolotl with a cyan-blue body, coral feathery gills, pale limbs and a fading tail, floating across a black field.">
-        <figcaption>latest app render · resting across the field</figcaption>
+        <figcaption>Current form of the particle axolotl, resting in a black field. This image comes from an app render made for study.</figcaption>
       </figure>
     </div>
   </section>
@@ -117,7 +116,7 @@ h2 { font-size: clamp(2.1rem, 4.6vw, 3.3rem); font-weight: 600; letter-spacing: 
   <div class="note">
     <div class="wrap">
       <strong>Please note</strong>
-      <span>Everything here is exploratory concept work. Nothing on this page is a shipped feature, a live demo, or a promise of one. Small labels inside the study sheets are animation timings, not dates.</span>
+      <span>Everything here is early concept work, with nothing shipped or live and no promises made. Small labels show animation timing in seconds, so they hold no dates.</span>
     </div>
   </div>
 
@@ -126,27 +125,21 @@ h2 { font-size: clamp(2.1rem, 4.6vw, 3.3rem); font-weight: 600; letter-spacing: 
       <div class="section-head">
         <div>
           <p class="kicker">01 · The creature</p>
-          <h2>Modelled on the animal, not the mascot.</h2>
+          <h2>Drawn from the real animal</h2>
         </div>
         <div class="rule"></div>
       </div>
-      <div class="two">
-        <figure class="panel">
-          <img src="img/states.webp" width="1500" height="720" alt="Fifteen latest Voxolotl keyframes in three rows: resting profiles, speaking poses and frontal views, built from blue particles with red-orange gills on black." loading="lazy">
-          <figcaption>Rest and speak keyframes from the current study pass. The small labels are seconds in the study, not dates.</figcaption>
-        </figure>
-        <div class="side">
-          <div class="card">
-            <h3>A real axolotl silhouette</h3>
-            <p>A wide, flat head; small lidless eyes set far apart; a straight mouth line; six feathery external gill stalks in three pairs; four short limbs and a long finned tail.</p>
-          </div>
-          <div class="card">
-            <h3>Depth, not outline</h3>
-            <p>The body and gills are built from thousands of particles in a volume, so the edge thins and dissolves and parts of the form pass in front of others. Cyan carries the body; coral carries the gills.</p>
-          </div>
-          <p class="small-print">These are drawn motion studies, not screenshots of a running app. The particle approach is the proposal; the sheets show how the form was explored.</p>
-        </div>
+      <div class="loops two">
+<figure class="loop"><img src="anim/rest.webp" data-still="anim/still-rest.webp" width="384" height="319" alt="Study loop: the latest particle Voxolotl at rest, in five frames." loading="lazy"><figcaption>rest</figcaption></figure>
+<figure class="loop"><img src="anim/speak.webp" data-still="anim/still-speak.webp" width="384" height="319" alt="Study loop: the latest particle Voxolotl speaking, in five frames." loading="lazy"><figcaption>speak</figcaption></figure>
       </div>
+      <p class="caption">Two short silent loops show the form at rest and speaking. Each frame comes from still study drawings placed in sequence.</p>
+      <div class="under">
+<div class="card"><h3>Built from the animal</h3><p>The head is wide and flat, with small eyes set far apart. A straight mouth sits low across the front of the face. Six feathery gill stalks in three pairs sit beside four short limbs and a finned tail.</p></div>
+<div class="card"><h3>Depth from many points</h3><p>Thousands of glowing points fill a deep volume of open space. Near the edges, points thin out and fade in soft steps. Points sit in depth order, so nearer parts overlap parts farther back. The body glows a calm cyan blue, while the gills glow warm coral.</p></div>
+      </div>
+      <p class="small-print">These silent loops come from drawn study frames placed in sequence. No screen from a running app appears in these studies.</p>
+      <details class="sheet"><summary>View the full study sheet</summary><img src="img/states.webp" width="1500" height="720" alt="Fifteen study frames of the particle Voxolotl at rest, speaking and facing forward." loading="lazy"></details>
     </div>
   </section>
 
@@ -155,27 +148,24 @@ h2 { font-size: clamp(2.1rem, 4.6vw, 3.3rem); font-weight: 600; letter-spacing: 
       <div class="section-head">
         <div>
           <p class="kicker">02 · Becoming the object</p>
-          <h2>The work changes the body.</h2>
+          <h2>It takes the shape of its work</h2>
         </div>
         <div class="rule"></div>
       </div>
-      <div class="two reverse">
-        <div class="side">
-          <div class="card">
-            <h3>It becomes what the job needs</h3>
-            <p>For a short job, the form can move into the shape of the thing it is working on — an open book, a globe, a clock, a banded sphere, a puzzle piece — then re-form.</p>
-          </div>
-          <div class="card">
-            <h3>Studied in motion</h3>
-            <p>Each row here is an animation sequence sampled at small time steps, showing the axolotl approaching, entering, holding and leaving the object rather than cutting between static poses.</p>
-          </div>
-          <p class="small-print">Motion-study frames. Labels are animation timings; this is not a finished transition or a shipped interaction.</p>
-        </div>
-        <figure class="panel">
-          <img src="img/motion.webp" width="1400" height="1641" alt="Five rows of motion-study frames showing the particle Voxolotl moving through an open book, a globe, a clock, a banded sphere and a puzzle." loading="lazy">
-          <figcaption><em>Motion study.</em> The form meets five objects — book, globe, clock, sphere and puzzle — across sampled frames.</figcaption>
-        </figure>
+      <div class="loops">
+<figure class="loop"><img src="anim/motion-book.webp" data-still="anim/still-motion-book.webp" width="384" height="319" alt="Motion study frames: the particle Voxolotl moves into an open book." loading="lazy"><figcaption>book</figcaption></figure>
+<figure class="loop"><img src="anim/motion-globe.webp" data-still="anim/still-motion-globe.webp" width="384" height="319" alt="Motion study frames: the particle Voxolotl moves around a globe." loading="lazy"><figcaption>globe</figcaption></figure>
+<figure class="loop"><img src="anim/motion-clock.webp" data-still="anim/still-motion-clock.webp" width="384" height="319" alt="Motion study frames: the particle Voxolotl moves through a clock." loading="lazy"><figcaption>clock</figcaption></figure>
+<figure class="loop"><img src="anim/motion-sphere.webp" data-still="anim/still-motion-sphere.webp" width="384" height="319" alt="Motion study frames: the particle Voxolotl moves with a banded sphere." loading="lazy"><figcaption>sphere</figcaption></figure>
+<figure class="loop"><img src="anim/motion-puzzle.webp" data-still="anim/still-motion-puzzle.webp" width="384" height="319" alt="Motion study frames: the particle Voxolotl fits a puzzle piece." loading="lazy"><figcaption>puzzle</figcaption></figure>
       </div>
+      <p class="caption">Five short loops show the form moving through each object. These early frame studies are timed carefully in seconds. The interaction shown in these loops remains unfinished.</p>
+      <div class="under">
+<div class="card"><h3>A short change of shape</h3><p>For a short time, the form can become an open book or a globe. It can take the shape of a clock or a banded sphere. It can also become a puzzle piece before the points gather again.</p></div>
+<div class="card"><h3>Frames sampled over time</h3><p>Each row holds frames sampled at set moments across time. You can watch it approach, enter, hold, then leave each object.</p></div>
+      </div>
+      <p class="small-print">These concept motion studies come from frames sampled over time. No finished transition or shipped interaction appears in these loops.</p>
+      <details class="sheet"><summary>View the full motion sheet</summary><img src="img/motion.webp" width="1400" height="1641" alt="Five rows of motion-study frames showing the particle Voxolotl moving through a book, globe, clock, banded sphere and puzzle." loading="lazy"></details>
     </div>
   </section>
 
@@ -184,35 +174,32 @@ h2 { font-size: clamp(2.1rem, 4.6vw, 3.3rem); font-weight: 600; letter-spacing: 
       <div class="section-head">
         <div>
           <p class="kicker">03 · Objects and work</p>
-          <h2>A vocabulary for what it does.</h2>
+          <h2>Everyday moments made into objects</h2>
         </div>
         <div class="rule"></div>
       </div>
-      <div class="two">
-        <figure class="panel">
-          <img src="img/objects.webp" width="1400" height="1641" alt="Five rows of animation studies showing a book, a page with a stylus, a checklist, an octopus and interlocking gears made from cyan, white and coral particles." loading="lazy">
-          <figcaption>Object studies in the same particle language: book, writing, checklist, octopus, gears. The labels are animation timings.</figcaption>
-        </figure>
-        <div class="side">
-          <div class="card">
-            <h3>Tools as shapes</h3>
-            <p>The agent's work is mostly words and states. The visual direction asks what those moments could look like as things: reading a book, writing a page, ticking a list, handling many arms, turning gears.</p>
-          </div>
-          <div class="card">
-            <h3>One particle vocabulary</h3>
-            <p>The same cyan body, coral accents and depth-sorted points carry the creature and the objects, so the agent can move between them without changing style or becoming a cartoon.</p>
-          </div>
-          <p class="small-print">These are concept and animation studies only. No object study is a committed feature or a claim about how a future version will work.</p>
-        </div>
+      <div class="loops">
+<figure class="loop"><img src="anim/object-book.webp" data-still="anim/still-object-book.webp" width="384" height="319" alt="Object study frames: a book made from cyan and coral particles." loading="lazy"><figcaption>book</figcaption></figure>
+<figure class="loop"><img src="anim/object-write.webp" data-still="anim/still-object-write.webp" width="384" height="319" alt="Object study frames: a page and stylus for writing." loading="lazy"><figcaption>writing</figcaption></figure>
+<figure class="loop"><img src="anim/object-checklist.webp" data-still="anim/still-object-checklist.webp" width="384" height="319" alt="Object study frames: a checklist with check marks." loading="lazy"><figcaption>checklist</figcaption></figure>
+<figure class="loop"><img src="anim/object-octopus.webp" data-still="anim/still-object-octopus.webp" width="384" height="319" alt="Object study frames: an octopus with curling arms." loading="lazy"><figcaption>octopus</figcaption></figure>
+<figure class="loop"><img src="anim/object-gears.webp" data-still="anim/still-object-gears.webp" width="384" height="319" alt="Object study frames: interlocking gears." loading="lazy"><figcaption>gears</figcaption></figure>
       </div>
+      <p class="caption">Five loops show objects made from the same glowing points. Small labels give animation timing in seconds for each study.</p>
+      <div class="under">
+<div class="card"><h3>Work shown as objects</h3><p>Most of the agent&#x27;s work on screen uses plain words and waits. Those quiet moments could take simple shapes that people can see. Reading a book and writing with a stylus suggest calm, careful work. A ticked checklist suggests clear order, and many arms with turning gears suggest busy effort.</p></div>
+<div class="card"><h3>One style across all forms</h3><p>The same cyan body and coral accents appear in every form here. Points stay placed in depth order throughout every study here. This shared style keeps the creature and objects together visually. The whole look stays calm and clear, and never turns cartoonish.</p></div>
+      </div>
+      <p class="small-print">These are concept studies only, made to explore simple shapes. No object here is a promised feature for later. Nothing here claims how a future version will work.</p>
+      <details class="sheet"><summary>View the full object sheet</summary><img src="img/objects.webp" width="1400" height="1641" alt="Five rows of animation studies showing a book, a page with a stylus, a checklist, an octopus and interlocking gears." loading="lazy"></details>
     </div>
   </section>
 
   <section class="close">
     <div class="wrap">
       <p class="kicker">Where this stands</p>
-      <h2>A design direction in public view.</h2>
-      <p>This page is an invitation to react to the latest direction — the less cartoony, more anatomical particle axolotl, its depth and gills, and the idea that it can become the object its work calls for. Nothing here is implemented, scheduled, or committed to. If something reads as decoration where it should help, or as too much where it should be quiet, that is the useful feedback.</p>
+      <h2>An early direction shared here</h2>
+      <p>The latest particle axolotl has real depth in its head and gills. It can become the object its work calls for, then return again. Nothing is built or scheduled, and we promise nothing — what feels useful, or too much?</p>
     </div>
   </section>
 </main>
@@ -221,6 +208,14 @@ h2 { font-size: clamp(2.1rem, 4.6vw, 3.3rem); font-weight: 600; letter-spacing: 
   <div><span class="dot"></span>Voxolotl · visual exploration</div>
   <div>concept only · no promises · no dates</div>
 </footer>
+
+<script>
+(() => {
+  if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('img[data-still]').forEach((img) => { img.src = img.dataset.still; });
+  }
+})();
+</script>
 
 </body>
 </html>
